@@ -1,0 +1,1 @@
+import{m as e}from"./entry.client-CS1HGQPr.js";import{c as t,z as n}from"./app-2Rv0S5CR.js";function r(r,i){return e({queryKey:t.gift(i),queryFn:async()=>{let{data:e,response:t}=await r.GET(`/gifts/{slug}`,{params:{path:{slug:i}}});if(!e)throw new n(`gift ${i}`,t.status);return e}})}export{r as t};
